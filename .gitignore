@@ -1,0 +1,17 @@
+# Credenciais reais — nunca subir
+config_tiny.json
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Planilhas com dados internos
+*.xlsx
+*.xls
+
+# Logs gerados pelo app
+log_sync_*.txt
+
+# Sistema
+.DS_Store
