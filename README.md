@@ -114,4 +114,6 @@ O token fica em `config_tiny.json`, só no computador de quem usa. Esse arquivo,
 
 ---
 
-Desenvolvido por Kauã Silva Santos
+Desenvolvido por [Kauã Silva Santos](https://kauasilvadsantos.github.io/portfolio/#fiscal)
+
+[Portfólio](https://kauasilvadsantos.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/kau%C3%A3-santos-730109321/) · [Outros projetos](https://github.com/kauasilvadsantos)
