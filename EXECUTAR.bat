@@ -61,7 +61,7 @@ SET SCRIPT_PATH=%~dp0sincronizar_tiny.py
 
 IF NOT EXIST "%SCRIPT_PATH%" (
     echo  [ERRO] Arquivo sincronizar_tiny.py nao encontrado!
-    echo  Coloque os 3 arquivos na mesma pasta.
+    echo  Extraia o ZIP inteiro e rode de novo.
     pause
     exit /b 1
 )

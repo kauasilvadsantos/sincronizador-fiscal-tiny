@@ -15,3 +15,5 @@ log_sync_*.txt
 
 # Sistema
 .DS_Store
+
+.pytest_cache/
