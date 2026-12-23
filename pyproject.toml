@@ -1,0 +1,12 @@
+[project]
+name = "sincronizador-fiscal-tiny"
+version = "1.1.0"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "openpyxl>=3.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
